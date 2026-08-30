@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "skills": {
+    "celo-builders": {
+      "source": "celobuilders.xyz",
+      "sourceType": "well-known",
+      "computedHash": "5f83a21bbd0f91fe3870648d74b8a3364f54001b2a0212cb1dd7f1859d6013dc"
+    },
+    "celopedia-skill": {
+      "source": "celo-org/celopedia-skills",
+      "sourceType": "github",
+      "skillPath": "skills/celopedia-skill/SKILL.md",
+      "computedHash": "49a7fd69222db50c95b5b465cf7129b1f29214d0f8d735d684d7e8eb854bbc44"
+    },
+    "docs-watch": {
+      "source": "celo-org/celopedia-skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/docs-watch/SKILL.md",
+      "computedHash": "a01a52f77057c9fbc395976c5c20ca46e7a87ae038952155ebd73b97899af940"
+    }
+  }
+}
